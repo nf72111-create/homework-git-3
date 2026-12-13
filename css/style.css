@@ -1,0 +1,54 @@
+*
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+background-color:white;
+color:rgb(102, 102, 102);
+font-family: Georgia, serif;
+}
+a {
+text-decoration: none;
+color: inherit;
+}
+
+.header {
+width: 90%;
+margin: auto;
+padding: 60px 0;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.logo {
+font-size: 27px;
+letter-spacing: 7px;
+color: #333333;
+}
+.menu {
+display: flex;
+align-items: center;
+gap: 75px;
+}
+.menu a {
+font-size: 12px;
+color: #474747;
+transition: 0.3s;
+}
+.menu a:hover {
+color: #b5a18c;
+}
+
+
+.hero {
+width: 90%;
+margin: 0 auto;
+}
+.hero img {
+width: 100%;
+height: 500px;
+object-fit: cover;
+display: block;
+}
