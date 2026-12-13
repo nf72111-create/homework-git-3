@@ -80,3 +80,35 @@ margin-top: 35px;
 font-size: 10px;
 color: #b4ad9e;
 }
+
+.posts {
+width: 75%;
+max-width: 900px;
+margin: 0 auto 80px;
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+column-gap: 60px;
+row-gap: 75px;
+}
+.post {
+min-width: 0;
+}
+.post img {
+width: 100%;
+height: 230px;
+object-fit: cover;
+display: block;
+margin-bottom: 25px;
+}
+.post h2 {
+font-size: 23px;
+font-weight: normal;
+color: #626262;
+margin-bottom: 20px;
+}
+.post .description {
+font-size: 12px;
+line-height: 1.7;
+}
+
+
