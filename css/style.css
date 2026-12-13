@@ -52,3 +52,31 @@ height: 500px;
 object-fit: cover;
 display: block;
 }
+
+.intro {
+width: 75%;
+max-width: 850px;
+margin: 65px auto 90px;
+}
+.category {
+color: #b4ad9e;
+font-size: 11px;
+margin-bottom: 20px;
+}
+.intro h1 {
+font-size: 28px;
+font-weight: normal;
+color: #626262;
+margin-bottom: 25px;
+}
+.description {
+font-size: 13px;
+line-height: 1.8;
+color: #626262;
+}
+.comment {
+display: inline-block;
+margin-top: 35px;
+font-size: 10px;
+color: #b4ad9e;
+}
